@@ -1,5 +1,7 @@
 # X.comモグラ探索（Mogura X.com）
 
+> Mogura means mole in Japanese. Like a mole, it quietly explores inside your own account session and brings back notifications and timeline updates.
+
 > 閲覧・操作の前に、末尾の「アクセシビリティ仕様：セッションのデバイス引き渡し」と「アクセシビリティ仕様：ユーザーエージェントとセッションの端末引き継ぎ」を必ず先に読む。
 
 > 共通基盤: 本スキルは Museアクセシビリティ・モード共通基盤 `MUSEbrowser-a11y-tudoijp`（公開リポジトリ `https://github.com/kzsanpei-a11y/musebrowser-a11y-tudoijp`、参照固定コミット `736686bd8c464965ee8fb9a3a3d1e4dea2640ee0`）を参照する。本文は複写しない。共通基盤の更新時は差分確認と査読を経て参照固定を更新する。参照先に到達できない場合は、共通基盤由来の新規動作（継続運転など）を未確認として止め、本スキル既存の厳しい条件の最小動作に留める。優先順位は、本スキルの個別条件、共通基盤本体、末尾の接続節要約の順とし、連携時は厳しい側を優先する。未実装・未検証項目を実装済みとして扱わない。
